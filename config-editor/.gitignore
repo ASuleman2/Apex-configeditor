@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Build output
+build/
+dist/
+installer/
+
+# Runtime log
+apex_editor.log
+
+# Superseded PNG previews, kept locally only
+apex_complete/_old_previews/
+devtools/preview_out/
